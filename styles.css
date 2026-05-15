@@ -3,6 +3,7 @@
 /* ---------- Tokens ---------- */
 :root {
   --bg: #ffffff;
+  --bg-color: #fafbff;
   --ink: #0f1729;
   --ink-2: #4D545C;
   --muted: #6b7488;
@@ -18,7 +19,7 @@
   --max: 1200px;
   --transition: all 0.3s ease;
   --section-padding: 80px 0;
-  --texture: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+  --texture: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.15'/%3E%3C/svg%3E");
 }
 
 /* ---------- Base Styles ---------- */
@@ -36,9 +37,9 @@ body {
   padding: 0;
   font-family: 'Poppins', sans-serif;
   color: var(--ink);
-  background-color: var(--bg);
+  background-color: var(--bg-color);
   background-image: var(--texture);
-  background-blend-mode: soft-light;
+  background-blend-mode: overlay;
   line-height: 1.6;
   font-size: 18px;
   letter-spacing: 0.01em;
@@ -67,7 +68,7 @@ section,
 .contact-card,
 .accordion details {
   background-image: var(--texture);
-  background-blend-mode: soft-light;
+  background-blend-mode: overlay;
 }
 
 a,
@@ -319,6 +320,11 @@ p {
 }
 
 /* ---------- Breadcrumb ---------- */
+.breadcrumb-wrapper {
+  background-image: var(--texture);
+  background-blend-mode: overlay;
+}
+
 .breadcrumb {
   padding: 90px 20px 18px;
   color: var(--muted);
@@ -672,8 +678,7 @@ p {
 }
 
 /* ---------- Features ---------- */
-.features {
-}
+.features {}
 
 .features h2 {
   margin-bottom: 0.4em;
@@ -733,8 +738,7 @@ p {
 }
 
 /* ---------- FAQ ---------- */
-.faq {
-}
+.faq {}
 
 .accordion {
   max-width: 100%;
@@ -958,8 +962,7 @@ p {
 }
 
 /* ---------- Manufacturing Process ---------- */
-.process {
-}
+.process {}
 
 .process-card {
   border-radius: 24px;
@@ -1152,8 +1155,7 @@ p {
 }
 
 /* ---------- Portfolio ---------- */
-.portfolio {
-}
+.portfolio {}
 
 
 .portfolio-grid {
@@ -1245,8 +1247,7 @@ p {
 }
 
 /* ---------- Resources ---------- */
-.resources {
-}
+.resources {}
 
 .resources-box {
   margin: 60px auto 0;
